@@ -1,1 +1,1 @@
-Welcome to the ThreeLinkage wiki!
+I am learning how to create a Wiki
